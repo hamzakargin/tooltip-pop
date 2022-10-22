@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tooltips</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Tooltips</h1>
+      <p>
+        A
+        <button class="tip" data-tip="The space between two baselines of text.">line height</button>
+        of 1.6 suits most screens. Keep the
+        <button class="tip" data-tip="The number of characters on one line.">measure</button> near
+        66 characters, and check the
+        <button class="tip" data-tip="The spacing between specific pairs of letters.">
+          kerning
+        </button>
+        in large titles.
+      </p>
+      <p class="hint">Hover, tap or tab to an underlined word.</p>
+      <div class="tipbox" id="tipbox" role="tooltip"></div>
+    </main>
+    <script src="js/jquery.min.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
